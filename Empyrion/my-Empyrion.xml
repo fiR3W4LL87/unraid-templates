@@ -19,7 +19,7 @@ Credits to bitr, creator of the container.</Overview>
   <Category>GameServers:</Category>
   <WebUI/>
   <TemplateURL/>
-  <Icon>https://cdn2.steamgriddb.com/file/sgdb-cdn/icon/157792e4abb490f99dbd738483e0d2d4/32/256x256.png</Icon>
+  <Icon>https://raw.githubusercontent.com/fiR3W4LL87/unraid-templates/main/images/my-empyrion-icon.png</Icon>
   <ExtraParams>--restart=unless-stopped</ExtraParams>
   <PostArgs/>
   <CPUset/>
